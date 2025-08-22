@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\bin\Debug\net8.0\EstruturasdeRepeticao.exe
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\bin\Debug\net8.0\EstruturasdeRepeticao.deps.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\bin\Debug\net8.0\EstruturasdeRepeticao.runtimeconfig.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\bin\Debug\net8.0\EstruturasdeRepeticao.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\bin\Debug\net8.0\EstruturasdeRepeticao.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.AssemblyInfo.cs
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\refint\EstruturasdeRepeticao.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\EstruturasdeRepeticao.genruntimeconfig.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\EstruturasdeRepeticao\obj\Debug\net8.0\ref\EstruturasdeRepeticao.dll

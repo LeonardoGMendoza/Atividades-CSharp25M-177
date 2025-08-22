@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\bin\Debug\net8.0\CalculadoradeTabuada.exe
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\bin\Debug\net8.0\CalculadoradeTabuada.deps.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\bin\Debug\net8.0\CalculadoradeTabuada.runtimeconfig.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\bin\Debug\net8.0\CalculadoradeTabuada.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\bin\Debug\net8.0\CalculadoradeTabuada.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.AssemblyInfo.cs
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\refint\CalculadoradeTabuada.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\CalculadoradeTabuada.genruntimeconfig.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoradeTabuada\obj\Debug\net8.0\ref\CalculadoradeTabuada.dll

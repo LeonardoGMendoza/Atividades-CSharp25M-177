@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Etapa1_ Variáveis/1.0.0": {
+        "runtime": {
+          "Etapa1_ Variáveis.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Etapa1_ Variáveis/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

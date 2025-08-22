@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\bin\Debug\net8.0\FundamnetosCSharp.exe
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\bin\Debug\net8.0\FundamnetosCSharp.deps.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\bin\Debug\net8.0\FundamnetosCSharp.runtimeconfig.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\bin\Debug\net8.0\FundamnetosCSharp.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\bin\Debug\net8.0\FundamnetosCSharp.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.AssemblyInfo.cs
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\refint\FundamnetosCSharp.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\FundamnetosCSharp.genruntimeconfig.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\FundamnetosCSharp\obj\Debug\net8.0\ref\FundamnetosCSharp.dll

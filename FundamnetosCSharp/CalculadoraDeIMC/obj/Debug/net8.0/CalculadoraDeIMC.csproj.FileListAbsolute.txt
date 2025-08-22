@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\bin\Debug\net8.0\CalculadoraDeIMC.exe
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\bin\Debug\net8.0\CalculadoraDeIMC.deps.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\bin\Debug\net8.0\CalculadoraDeIMC.runtimeconfig.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\bin\Debug\net8.0\CalculadoraDeIMC.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\bin\Debug\net8.0\CalculadoraDeIMC.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.AssemblyInfo.cs
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\refint\CalculadoraDeIMC.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\CalculadoraDeIMC.genruntimeconfig.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\CalculadoraDeIMC\obj\Debug\net8.0\ref\CalculadoraDeIMC.dll

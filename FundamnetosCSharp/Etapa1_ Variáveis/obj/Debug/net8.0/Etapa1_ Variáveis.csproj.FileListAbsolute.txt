@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\bin\Debug\net8.0\Etapa1_ Variáveis.exe
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\bin\Debug\net8.0\Etapa1_ Variáveis.deps.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\bin\Debug\net8.0\Etapa1_ Variáveis.runtimeconfig.json
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\bin\Debug\net8.0\Etapa1_ Variáveis.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\bin\Debug\net8.0\Etapa1_ Variáveis.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.AssemblyInfo.cs
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\refint\Etapa1_ Variáveis.dll
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.pdb
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\Etapa1_ Variáveis.genruntimeconfig.cache
+C:\Users\fic\Desktop\CodigosC#\FundamnetosCSharp\Etapa1_ Variáveis\obj\Debug\net8.0\ref\Etapa1_ Variáveis.dll
